@@ -1,0 +1,17 @@
+Name: Anubhav
+Email: anubhav8890@gmail.com
+Phone: 8840809157
+
+SUMMARY
+IIT student with strong foundation in algorithms and systems programming.
+
+SKILLS
+C++, Python, Algorithms, Data Structures, Machine Learning, Research
+
+EXPERIENCE
+Research Intern - IIT Dharwad (2024)
+- Conducted research on optimization algorithms using Python
+- Published findings in college journal
+
+EDUCATION
+B.Tech - IIT Dharwad

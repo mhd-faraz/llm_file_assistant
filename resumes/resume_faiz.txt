@@ -1,0 +1,17 @@
+Name: Faiz
+Email: faiz678@gmail.com
+Phone: 9364589900
+
+SUMMARY
+Motivated developer with interest in AI and machine learning.
+
+SKILLS
+Python, Machine Learning, TensorFlow, SQL, Data Analysis
+
+EXPERIENCE
+Research Assistant - Chandigarh University (2024)
+- Worked on Python-based ML models
+- Analyzed datasets using Pandas
+
+EDUCATION
+B.Tech Computer Science - Chandigarh University

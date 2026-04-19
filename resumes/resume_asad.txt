@@ -1,0 +1,17 @@
+Name: Asad
+Email: asas1223@gmail.com
+Phone: 7282598233
+
+SUMMARY
+Backend-focused developer with strong problem-solving skills.
+
+SKILLS
+Python, Django, REST APIs, MySQL, Docker, Linux
+
+EXPERIENCE
+Backend Developer Intern (2024)
+- Built REST APIs using Python and Django
+- Managed MySQL databases
+
+EDUCATION
+B.Tech Computer Science - Chandigarh University

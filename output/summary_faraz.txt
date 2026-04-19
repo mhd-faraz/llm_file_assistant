@@ -1,0 +1,3 @@
+Here's a professional summary based on the provided resume content:
+
+"Dedicated and detail-oriented computer science student with a strong foundation in programming languages, including Python, JavaScript, and React. Proficient in web development with HTML, CSS, and Git. Gained hands-on experience in building software solutions through an internship at a tech startup, where I contributed to frontend and backend development projects. I am excited to apply my skills and knowledge to drive innovative solutions and collaborations in the tech industry."

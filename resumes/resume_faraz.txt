@@ -1,0 +1,17 @@
+Name: Faraz
+Email: rfaraz5678@gmail.com
+Phone: 8299677254
+
+SUMMARY
+Passionate computer science student eager to build real-world software solutions.
+
+SKILLS
+Python, JavaScript, React, HTML, CSS, Git
+
+EXPERIENCE
+Intern - Tech Startup (2024)
+- Developed web features using JavaScript and React
+- Assisted in Python backend development
+
+EDUCATION
+B.Tech Computer Science - Chandigarh University

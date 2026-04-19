@@ -1,0 +1,17 @@
+Name: Divyansh
+Email: divyansh000@gmail.com
+Phone: 9834567654
+
+SUMMARY
+Full stack developer with hands-on project experience from SRM Chennai.
+
+SKILLS
+Python, Flask, JavaScript, Node.js, MongoDB, AWS, React
+
+EXPERIENCE
+Full Stack Intern - SRM Tech Club (2024)
+- Built full stack web apps using Python Flask and React
+- Deployed projects on AWS
+
+EDUCATION
+B.Tech Computer Science - SRM University Chennai
